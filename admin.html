@@ -61,8 +61,8 @@
   </main>
 
   <script>
-    const repoOwner = "shougongworker";
-    const repoName = "---";
+    const repoOwner = "shoug4ong";
+    const repoName = "-";
     const branch = "main";
     const qrPath = "consultation-code-v2.webp";
     const tokenInput = document.querySelector("#token");
@@ -115,11 +115,11 @@
           }
         );
         if (!repoResponse.ok) {
-          throw new Error("Token 无效，或未授权访问仓库 shougongworker/---");
+          throw new Error("Token 无效，或未授权访问仓库 shoug4ong/-");
         }
         const repo = await repoResponse.json();
         if (!repo.permissions?.push) {
-          throw new Error("当前账户没有写入仓库 shougongworker/--- 的权限：请确认 PAT 所属 GitHub 账户是仓库所有者或协作者，并已授予 Contents write 权限");
+          throw new Error("当前账户没有写入仓库 shoug4ong/- 的权限：请确认 PAT 所属 GitHub 账户是仓库所有者或协作者，并已授予 Contents write 权限");
         }
 
         sessionStorage.setItem("github-admin-token", token);
@@ -232,7 +232,7 @@
           if (response.ok) break;
           if (response.status === 409 && attempt < 2) continue;
           if (response.status === 403 || response.status === 404) {
-            throw new Error("Token 没有写入权限：请确认已为 shougongworker/--- 授予 Contents write 权限");
+            throw new Error("Token 没有写入权限：请确认已为 shoug4ong/- 授予 Contents write 权限");
           }
           if (response.status === 409) {
             throw new Error("二维码文件仍在被其他操作更新，请稍后重试。");
