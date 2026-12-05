@@ -458,12 +458,22 @@
       }
 
       .code-guides {
-        gap: 6px;
+        grid-template-columns: minmax(40px, 58px) minmax(0, 210px) minmax(40px, 58px);
+        width: min(100%, 300px);
+        gap: 5px;
+      }
+
+      .code-frame {
+        max-width: 210px;
+        margin: 0 auto;
+        padding: 7px;
       }
 
       .code-guide {
-        padding: 8px 1px;
-        font-size: clamp(12px, 3.8vw, 15px);
+        min-height: 72px;
+        padding: 7px 1px;
+        font-size: clamp(15px, 4.5vw, 17px);
+        line-height: 1.25;
       }
 
       .code-note {
@@ -608,14 +618,14 @@
           <h2 id="scan-title">对手作感兴趣？扫码聊聊</h2>
           <p class="scan-caption">先问清具体内容与合作方式，再判断是否适合自己</p>
           <div class="code-guides" aria-label="二维码使用提示">
-            <p class="code-guide">长按图片识别二维码</p>
+            <p class="code-guide">长按搜一搜</p>
             <div class="code-frame">
               <picture>
                 <source srcset="consultation-code-v2.webp" type="image/webp">
                 <img class="code" src="consultation-code-v2.webp" width="329" height="328" alt="微信小程序咨询码" fetchpriority="high">
               </picture>
             </div>
-            <p class="code-guide">截图保存后微信识别</p>
+            <p class="code-guide">截图搜一搜</p>
           </div>
           <p class="code-note">
             <strong>手机打不开本页？长按二维码</strong>
